@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="tg">
+<head>
+<meta charset="utf-8">
+<title>GROUP-13 — дарсҳои барномасозӣ</title>
+<meta name="claude:search" content="Вебсайти омӯзишии GROUP-13 бо дарсҳои оддӣ ва кӯтоҳи HTML, CSS ва JavaScript. Ҳар дарс мисоли код дорад ва дар озмоишгоҳи зинда кор мекунад. Тарҳ бо рақами калони 13 ва се рангаи забонҳо.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f4;--card:#fff;--ink:#0d1f1e;--mut:#51615f;--line:#d9e0de;--html:#e44d26;--css:#2965f1;--js:#f0c800;--code:#0f1720;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1211;--card:#141d1c;--ink:#eaf2f0;--mut:#9fb2af;--line:#243433}}
+:root[data-theme="dark"]{--bg:#0b1211;--card:#141d1c;--ink:#eaf2f0;--mut:#9fb2af;--line:#243433}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Onest,system-ui,"Segoe UI",Arial,sans-serif;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:Unbounded,Arial,sans-serif;font-size:clamp(28px,5vw,40px);font-weight:800;text-decoration:none;color:var(--ink)}
+nav a{margin-left:18px;color:var(--mut);text-decoration:none;font-weight:600}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:40px 0}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.1;font-weight:800;margin:0 0 16px}
+.hero p{color:var(--mut);font-size:18px;max-width:520px}
+.big{font-family:Unbounded,Arial,sans-serif;font-size:clamp(180px,34vw,360px);line-height:1;text-align:center;
+text-shadow:6px 6px 0 var(--html),12px 12px 0 var(--css),18px 18px 0 var(--js)}
+.btn{display:inline-block;padding:14px 24px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+h2{font-size:28px;margin:48px 0 16px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tab{text-align:left;padding:18px;border:2px solid var(--line);background:var(--card);border-radius:16px;cursor:pointer;font:inherit;color:inherit}
+.tab b{display:flex;align-items:center;gap:10px;font-family:Unbounded,Arial,sans-serif;font-size:20px}
+.tab i{width:16px;height:16px;border-radius:4px;background:var(--c)}
+.tab span{color:var(--mut)}
+.tab[aria-selected="true"]{border-color:var(--c);box-shadow:0 0 0 3px var(--c)}
+.lesson{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--c);border-radius:16px;padding:22px;margin:16px 0}
+.lesson h3{margin:0 0 6px;font-size:21px}
+.lesson p{margin:0 0 14px;color:var(--mut)}
+pre{background:var(--code);color:#e6edf3;padding:16px;border-radius:12px;overflow-x:auto;font:14px/1.5 Consolas,Menlo,monospace;margin:0 0 14px}
+.try{font:inherit;font-weight:700;padding:10px 16px;border-radius:10px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+.try:hover{background:var(--ink);color:var(--bg)}
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+textarea{width:100%;height:320px;background:var(--code);color:#e6edf3;border:0;border-radius:12px;padding:14px;font:14px/1.5 Consolas,Menlo,monospace;resize:vertical}
+iframe{width:100%;height:320px;border:1px solid var(--line);border-radius:12px;background:#fff}
+footer{margin-top:60px;padding:24px 0;border-top:1px solid var(--line);color:var(--mut)}
+.sc{font-weight:700;margin:0 0 12px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.q b{display:block;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:left;font:inherit;padding:10px 14px;margin:6px 0;border-radius:10px;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--ink)}
+.opt.ok{background:#16a34a;border-color:#16a34a;color:#fff}
+.opt.bad{background:#dc2626;border-color:#dc2626;color:#fff}
+body{overflow-x:hidden}
+.big{padding:0 36px 36px;animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg);text-shadow:6px 6px 0 var(--html),12px 12px 0 var(--css),18px 18px 0 var(--js)}50%{transform:translateY(-18px) rotate(4deg);text-shadow:16px 16px 0 var(--html),32px 32px 0 var(--css),48px 48px 0 var(--js)}}
+@media(prefers-reduced-motion:reduce){.big{animation:none}}
+.lg{display:flex;gap:6px}
+.lg button{font:inherit;font-weight:700;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.lg button[aria-pressed='true']{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:560px){nav{order:3;width:100%}nav a{margin:0 16px 0 0}}
+.lesson .try{margin:0 8px 8px 0}
+.try[aria-pressed='true']{background:#16a34a;border-color:#16a34a;color:#fff}
+.lesson.fin{border-left-color:#16a34a}
+.pb{margin-top:10px;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.pb u{display:block;height:100%;background:var(--c);transition:width .4s}
+.pc{display:block;margin-top:4px;color:var(--mut);font-size:13px}
+.sb{width:100%;padding:12px 16px;margin:18px 0 0;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.lg .tgl{width:38px;padding:6px 0}
+.lead{color:var(--mut);font-size:18px;max-width:760px}
+.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ic{background:var(--card);border:1px solid var(--line);border-top:8px solid var(--c);border-radius:16px;padding:20px}
+.ic h3{margin:0 0 10px;font-family:Unbounded,Arial,sans-serif;font-size:20px}
+.ic p{margin:0 0 10px}
+.ic pre{margin:12px 0 0}
+.tip{margin-top:16px;padding:14px 18px;border-radius:12px;background:var(--card);border:2px dashed var(--ink)}
+@media(max-width:760px){.ig{grid-template-columns:1fr}}
+:focus-visible{outline:3px solid var(--css);outline-offset:2px}
+@media(max-width:760px){.hero,.lab,.tabs{grid-template-columns:1fr}.big{font-size:min(54vw,210px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="logo" href="#">GROUP-13</a><nav><a href="#lessons">Дарсҳо</a><a href="#quiz">Санҷиш</a><a href="#lab">Озмоишгоҳ</a></nav></header>
+
+  <section class="hero">
+    <div>
+      <h1>Барномасозиро содда ва қадам ба қадам ёд гиред</h1>
+      <p>Се роҳ: HTML, CSS ва JavaScript. Ҳар дарс кӯтоҳ аст, мисоли код дорад ва шумо онро худатон дар озмоишгоҳ месанҷед.</p>
+      <a class="btn" href="#lessons">Оғози дарсҳо</a>
+    </div>
+    <div class="big" aria-hidden="true">13</div>
+  </section>
+
+  <h2 id="lessons">Роҳро интихоб кунед</h2>
+  <div class="tabs" role="tablist">
+    <button class="tab" data-t="html" style="--c:var(--html)"><b><i></i>HTML</b><span>Сохтори саҳифа</span></button>
+    <button class="tab" data-t="css" style="--c:var(--css)"><b><i></i>CSS</b><span>Намуд ва дизайн</span></button>
+    <button class="tab" data-t="js" style="--c:var(--js)"><b><i></i>JavaScript</b><span>Ҷон ва рафтор</span></button>
+  </div>
+  <div id="list"></div>
+  <div id="quiz"></div>
+
+  <h2 id="lab">Озмоишгоҳ</h2>
+  <p style="color:var(--mut)">Код нависед ё тағйир диҳед. Натиҷа дар тарафи рост худ аз худ нав мешавад.</p>
+  <div class="lab">
+    <textarea id="ed" spellcheck="false" aria-label="Код"></textarea>
+    <iframe id="fr" sandbox="allow-scripts" title="Натиҷа"></iframe>
+  </div>
+
+  <footer>GROUP-13 · Мо якҷоя меомӯзем</footer>
+</div>
+
+<script>
+const L = {
+html: {c:'var(--html)', items:[
+['Аввалин саҳифа','Ҳар унсур бо тег навишта мешавад: <h1> мекушояд, </h1> мебандад. <h1> — сарлавҳа, <p> — матн.',
+`<h1>Салом, ҷаҳон!</h1>
+<p>Ин аввалин саҳифаи ман аст.</p>`],
+['Рӯйхат ва истинод','<ul> рӯйхати нуқтадор аст, <li> — ҳар банди он. <a href="..."> истинод месозад.',
+`<h2>Меваҳо</h2>
+<ul>
+  <li>Себ</li>
+  <li>Анор</li>
+</ul>
+<a href="#">Ин истинод аст</a>`],
+['Тугма ва майдони воридот','<input> ҷои навиштан, <button> тугма аст. Онҳо тегги бастагӣ надоранд.',
+`<input placeholder="Номатон">
+<button>Фиристодан</button>`]
+]},
+css: {c:'var(--css)', items:[
+['Ранг ва андоза','CSS ба унсур намуд медиҳад. Аввал номи унсур (h1), баъд дар { } хосиятҳо: color — ранги матн, font-size — андоза.',
+`<style>
+  h1 { color: tomato; font-size: 40px; }
+  p  { color: gray; }
+</style>
+<h1>Салом!</h1>
+<p>Ин матн хокистарӣ аст.</p>`],
+['Қуттӣ','Ҳар унсур як қуттист: padding — фосилаи дарун, border — хат, border-radius — гӯшаҳои мудаввар.',
+`<style>
+  .box {
+    padding: 20px;
+    border: 3px solid teal;
+    border-radius: 16px;
+    background: #e6fffa;
+  }
+</style>
+<div class="box">Ман қуттӣ ҳастам</div>`],
+['Унсурҳо дар як қатор','display: flex унсурҳоро дар як қатор мегузорад, gap — фосилаи байни онҳо.',
+`<style>
+  .row { display: flex; gap: 10px; }
+  .row div { background: gold; padding: 20px; }
+</style>
+<div class="row">
+  <div>1</div><div>2</div><div>3</div>
+</div>`]
+]},
+js: {c:'var(--js)', items:[
+['Тағйирёбанда ва матн','let қиматро нигоҳ медорад. getElementById унсурро меёбад, textContent матнашро иваз мекунад.',
+`<h1 id="t"></h1>
+<script>
+  let name = 'Дӯстам';
+  document.getElementById('t').textContent = 'Салом, ' + name + '!';
+<\/script>`],
+['Тугма ва ҳодиса','onclick — ҳангоми пахши тугма функсия кор мекунад. Ин ҷо ҳисобкунак аст: ҳар пахш 1 илова мекунад.',
+`<button id="b">Пахш кунед</button>
+<p id="p">0</p>
+<script>
+  let n = 0;
+  document.getElementById('b').onclick = function () {
+    n = n + 1;
+    document.getElementById('p').textContent = n;
+  };
+<\/script>`],
+['Шарт ва ҳалқа','for коркардро такрор мекунад, if шартро месанҷад. % — боқимондаи тақсим: агар 0 бошад, рақам ҷуфт аст.',
+`<div id="o"></div>
+<script>
+  let s = '';
+  for (let i = 1; i <= 6; i++) {
+    if (i % 2 === 0) s += i + ' — ҷуфт<br>';
+    else s += i + ' — тоқ<br>';
+  }
+  document.getElementById('o').innerHTML = s;
+<\/script>`]
+]}
+};
+
+const X = '</' + 'script>';
+L.html.items.push(
+['Сарлавҳаҳо ва сатри нав','h1 — калонтарин сарлавҳа, h6 — хурдтарин. <br> сатрро мешиканад, <hr> хати ҷудокунанда мекашад.',`<h1>Калон</h1><h3>Миёна</h3><h6>Хурд</h6>\nСатри 1<br>Сатри 2<hr>`],
+['Матни ғафс ва каҷ','<b> матнро ғафс, <i> каҷ, <u> зердор мекунад.',`<p><b>Ғафс</b>, <i>каҷ</i>, <u>зердор</u></p>`],
+['Рӯйхати рақамдор','<ol> рӯйхатро аз 1 рақам мекунад, <li> — ҳар банд.',`<ol><li>Хоб</li><li>Субҳона</li><li>Дарс</li></ol>`],
+['Ҷадвал','<table> — ҷадвал, <tr> — сатр, <th> — сарлавҳаи сутун, <td> — ҳуҷайра.',`<table border='1'><tr><th>Ном</th><th>Синну сол</th></tr><tr><td>Алӣ</td><td>15</td></tr></table>`],
+['div ва span','<div> блоки калон аст, <span> порчаи матн дар дохили сатр.',`<div>Ин блок аст</div>\n<p>Матн бо <span style='color:red'>порчаи сурх</span></p>`],
+['Шакл (форма)','<form> воридотро гурӯҳ мекунад, <label> номи майдон, <select> интихоби рӯйхатӣ.',`<form><label>Шаҳр: <select><option>Душанбе</option><option>Хуҷанд</option></select></label><br><label><input type='checkbox'> Розиям</label></form>`],
+['Сохтори саҳифа','<header> — боло, <main> — мундариҷа, <footer> — поён. Онҳо қисмҳоро маъно медиҳанд.',`<header><h1>Сайти ман</h1></header>\n<main><p>Мундариҷа</p></main>\n<footer>Group-13</footer>`]
+);
+L.html.q = [
+['Сарлавҳаи калонтарин кадом аст?',['<p>','<h6>','<h1>'],2],
+['Истинод бо кадом тег сохта мешавад?',['<a>','<li>','<br>'],0],
+['Рӯйхати нуқтадор кадом аст?',['<ol>','<table>','<ul>'],2],
+['Тегги тугма кадом аст?',['<input>','<button>','<form>'],1],
+['Барои шиканидани сатр чӣ истифода мешавад?',['<b>','<hr>','<br>'],2],
+['<td> дар ҷадвал чист?',['Ҳуҷайра','Сатр','Сарлавҳа'],0],
+['Матнро ғафс кардан:',['<i>','<b>','<u>'],1],
+['Қисми поёни саҳифа:',['<header>','<main>','<footer>'],2]
+];
+L.css.items.push(
+['Class ва id','Нуқта (.) class-ро, аломати # id-ро интихоб мекунад.',`<style>.red{color:red} #big{font-size:30px}</style>\n<p class='red'>Сурх</p>\n<p id='big'>Калон</p>`],
+['Фон ва ранг','background — фон, color — матн. Ранг: ном (gold), #ff0000 ё rgb(255,0,0).',`<style>div{background:#1f3a7a;color:white;padding:20px}</style><div>Матни сафед дар фони кабуд</div>`],
+['Матн','text-align — ҷойгиршавӣ, font-weight — ғафсӣ, text-decoration — зердор.',`<style>h2{text-align:center;font-weight:800;text-decoration:underline}</style><h2>Дар миёна</h2>`],
+['Фосилаи беруна: margin','margin — фосилаи беруни қуттӣ, padding — фосилаи дарунӣ.',`<style>.a{background:gold;padding:10px;margin:30px}</style><div class='a'>Қуттӣ 1</div><div class='a'>Қуттӣ 2</div>`],
+['Ҳолати ишора: hover',':hover вақте кор мекунад, ки муш болои унсур меояд.',`<style>button{padding:12px;border:0;background:teal;color:white}button:hover{background:orange}</style><button>Мушро биёред</button>`],
+['Grid','display:grid ва grid-template-columns унсурҳоро ба сутунҳо тақсим мекунад.',`<style>.g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.g div{background:#cfe;padding:20px}</style><div class='g'><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div></div>`],
+['Ҷунбиш','transition тағйирро мулоим мекунад, transform — калон, хурд ё каҷ мекунад.',`<style>.b{width:80px;height:80px;background:tomato;transition:.4s}.b:hover{transform:scale(1.5) rotate(15deg)}</style><div class='b'></div>`]
+);
+L.css.q = [
+['Ранги матнро кадом хосият тағйир медиҳад?',['color','background','border'],0],
+['Селектори class бо кадом аломат оғоз мешавад?',['#','.','*'],1],
+['Фосилаи дарунии қуттӣ:',['margin','padding','gap'],1],
+['Унсурҳоро дар як қатор мегузорад:',['display:none','position:fixed','display:flex'],2],
+['Гӯшаҳои мудаввар:',['border-radius','box-shadow','font-size'],0],
+['Ҳангоми болои муш омадан кор мекунад:',[':first',':hover',':active'],1],
+['Андозаи ҳарфро иваз мекунад:',['text-align','line','font-size'],2],
+['Тақсим ба сутунҳо:',['display:grid','display:block','float'],0]
+];
+L.js.items.push(
+['Функсия','function коди такроршавандаро бо ном нигоҳ медорад: ба он қимат медиҳем ва ҷавоб мегирем.',`<p id='r'></p>\n<script>\n  function sum(a, b) { return a + b; }\n  document.getElementById('r').textContent = sum(7, 5);\n${X}`],
+['Массив','Массив — рӯйхати қиматҳо: [1, 2, 3]. Ба унсур бо рақам мерасем, рақамгузорӣ аз 0 оғоз мешавад.',`<p id='r'></p>\n<script>\n  const f = ['Себ', 'Анор', 'Ангур'];\n  document.getElementById('r').textContent = f[1] + ', ҳамагӣ: ' + f.length;\n${X}`],
+['Объект','Объект ҳосиятҳоро бо ном нигоҳ медорад: { ном: қимат }.',`<p id='r'></p>\n<script>\n  const man = { name: 'Алӣ', age: 15 };\n  document.getElementById('r').textContent = man.name + ' — ' + man.age + ' сола';\n${X}`],
+['Воридоти корбар','input.value матни навишташударо мегирад.',`<input id='i' placeholder='Номатон'> <button id='b'>Салом</button>\n<p id='r'></p>\n<script>\n  document.getElementById('b').onclick = function () {\n    document.getElementById('r').textContent = 'Салом, ' + document.getElementById('i').value + '!';\n  };\n${X}`],
+['Тағйири услуб','element.style хосиятҳои CSS-ро аз JavaScript тағйир медиҳад.',`<button id='b'>Ранг иваз кун</button>\n<script>\n  document.getElementById('b').onclick = function () {\n    document.body.style.background = 'gold';\n  };\n${X}`],
+['Рақами тасодуфӣ','Math.random() рақами байни 0 ва 1 медиҳад, Math.floor онро ба бутун мекунад.',`<button id='b'>Рақам</button> <b id='r'></b>\n<script>\n  document.getElementById('b').onclick = function () {\n    document.getElementById('r').textContent = Math.floor(Math.random() * 10) + 1;\n  };\n${X}`],
+['Вақт: setInterval','setInterval функсияро ҳар чанд миллисония такрор мекунад.',`<h1 id='t'>0</h1>\n<script>\n  let s = 0;\n  setInterval(function () {\n    s++;\n    document.getElementById('t').textContent = s;\n  }, 1000);\n${X}`]
+);
+L.js.q = [
+['Тағйирёбанда бо кадом калима эълон мешавад?',['int','print','let'],2],
+['Унсурро аз рӯи id кадом функсия меёбад?',['getElementById','getText','makeId'],0],
+['Рақамгузории массив аз кадом рақам оғоз мешавад?',['1','0','-1'],1],
+['Ҳангоми пахши тугма кадом ҳодиса кор мекунад?',['onload','onerror','onclick'],2],
+['Шартро кадом калима месанҷад?',['for','if','let'],1],
+['Math.random() чӣ медиҳад?',['Матн','Рақами 100','Рақами байни 0 ва 1'],2],
+['Такрори коркард ҳар сония:',['setTimeout','setInterval','setValue'],1],
+['Қимати майдони воридот чӣ тавр гирифта мешавад?',['input.get','input.text','input.value'],2]
+];
+
+L.html.items.push(
+['Иқтибос ва код','<blockquote> иқтибос, <code> порчаи код, <pre> матнро бо фосила ва сатрҳояш нигоҳ медорад.',`<blockquote>Донишро ҷӯ, то он ки зинда ҳастӣ.</blockquote>
+<p>Тег: <code>&lt;h1&gt;</code></p>
+<pre>Сатр 1
+   Сатр 2</pre>`],
+['Қисми кушодашаванда','<details> бо <summary> матнро пинҳон мекунад ва бо пахш мекушояд.',`<details>
+  <summary>Саволро пахш кунед</summary>
+  <p>Ҷавоб инҷост!</p>
+</details>`],
+['Рӯйхати тавсиф','<dl> — рӯйхат, <dt> — истилоҳ, <dd> — маъно.',`<dl>
+  <dt>HTML</dt><dd>Сохтори саҳифа</dd>
+  <dt>CSS</dt><dd>Намуд</dd>
+</dl>`],
+['progress ва meter','<progress> раванди иҷроро, <meter> миқдорро дар диапазон нишон медиҳад.',`<progress value='60' max='100'></progress>
+<meter value='0.7'></meter>`],
+['Навъҳои input','type навъи майдонро муайян мекунад: number, date, color, range, password.',`<input type='number' value='5'><br>
+<input type='date'><br>
+<input type='color' value='#ff0000'><br>
+<input type='range'>`],
+['textarea ва label','<textarea> майдони матни калон, <label for> номро ба майдон мепайвандад.',`<label for='m'>Паём:</label><br>
+<textarea id='m' rows='3' cols='30'></textarea><br>
+<button>Фиристодан</button>`],
+['Атрибутҳо','Атрибут ба тег маълумоти иловагӣ медиҳад: title — маслиҳат, style — услуб, hidden — пинҳон.',`<p title='Ин маслиҳат аст'>Мушро болои ин матн нигоҳ доред</p>
+<p hidden>Ман пинҳонам</p>`],
+['Ҷадвал: якҷоя кардан','colspan ҳуҷайраро ба якчанд сутун васеъ мекунад, rowspan — ба якчанд сатр.',`<table border='1'>
+  <tr><th colspan='2'>Натиҷаҳо</th></tr>
+  <tr><td>Алӣ</td><td>90</td></tr>
+  <tr><td>Вали</td><td>85</td></tr>
+</table>`],
+['Аломатҳои махсус','Барои навиштани < ва > ё © рамз истифода мебаранд: &lt; &gt; &copy;.',`<p>&lt;p&gt; — ин тег аст</p>
+<p>&copy; GROUP-13</p>`],
+['Тасвири SVG','SVG тасвирро бо код мекашад: <circle> давра, <rect> росткунҷа.',`<svg width='200' height='100'>
+  <rect width='90' height='90' fill='tomato'/>
+  <circle cx='150' cy='45' r='40' fill='teal'/>
+</svg>`]
+);
+L.css.items.push(
+['Андоза','width — паҳно, height — баландӣ, max-width — аз ин калонтар нашавад.',`<style>.b{width:50%;max-width:300px;height:60px;background:#7fd}</style>
+<div class='b'>Қуттии 50%</div>`],
+['Намуди хат','border-style: solid, dashed, dotted, double.',`<style>p{padding:8px;border-width:3px;border-color:teal}</style>
+<p style='border-style:dashed'>dashed</p>
+<p style='border-style:dotted'>dotted</p>
+<p style='border-style:double'>double</p>`],
+['Соя','box-shadow ба қуттӣ, text-shadow ба матн соя медиҳад.',`<style>.c{width:150px;padding:20px;box-shadow:6px 6px 14px #888}h1{text-shadow:3px 3px 0 gold}</style>
+<h1>Соя</h1><div class='c'>Қуттӣ</div>`],
+['Градиент','linear-gradient ду ё зиёда рангро мулоим омехта мекунад.',`<style>div{height:100px;background:linear-gradient(90deg,tomato,gold,teal)}</style><div></div>`],
+['Ҷойгиршавӣ: position','relative — нисбат ба ҷои худ, absolute — нисбат ба падар. top, right ва ғайра масофаро медиҳанд.',`<style>.p{position:relative;height:100px;background:#eee}.k{position:absolute;top:10px;right:10px;background:tomato;padding:8px}</style>
+<div class='p'>Падар<div class='k'>Гӯшаи рост</div></div>`],
+['Flex: ҷойгир кардан','justify-content — самти уфуқӣ, align-items — амудӣ. Қиматҳо: center, space-between.',`<style>.f{display:flex;justify-content:space-between;align-items:center;height:100px;background:#eee}.f div{background:gold;padding:12px}</style>
+<div class='f'><div>A</div><div>B</div><div>C</div></div>`],
+['Воҳидҳои андоза','px — нуқта, % — ҳиссаи падар, rem — нисбат ба ҳарфи асосӣ, vw — ҳиссаи паҳнои экран.',`<style>h2{font-size:2rem}.w{width:50vw;background:#cfe;padding:1rem}</style>
+<h2>2rem</h2><div class='w'>Паҳно 50vw</div>`],
+['Шаффофӣ ва курсор','opacity аз 0 то 1 шаффофиро, cursor намуди мушро иваз мекунад.',`<style>.o{padding:20px;background:teal;color:white;opacity:.6;cursor:pointer}.o:hover{opacity:1}</style>
+<div class='o'>Мушро биёред</div>`],
+['Анимация','@keyframes қадамҳои анимацияро менависад, animation онро ба унсур мебандад.',`<style>@keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-40px)}}.d{width:50px;height:50px;margin-top:50px;border-radius:50%;background:tomato;animation:jump 1s infinite}</style>
+<div class='d'></div>`],
+['Мувофиқат ба экран','@media шарт мегузорад: агар экран танг бошад, услуби дигар кор мекунад.',`<style>body{background:#cfe}@media (max-width:400px){body{background:#fdc}}</style>
+<p>Паҳнои рӯйнаморо тағйир диҳед: ранг иваз мешавад.</p>`]
+);
+L.js.items.push(
+['Якчанд тугма','querySelectorAll ҳамаи унсурҳои мувофиқро меёбад, forEach ҳар яктояшро давр мезанад.',`<button>A</button> <button>B</button> <button>C</button>
+<p id='r'></p>
+<script>
+  document.querySelectorAll('button').forEach(function (b) {
+    b.onclick = function () { document.getElementById('r').textContent = 'Пахш шуд: ' + b.textContent; };
+  });
+${X}`],
+['Унсури нав илова кардан','createElement унсур месозад, appendChild онро ба саҳифа мегузорад.',`<button id='b'>Илова</button>
+<ul id='l'></ul>
+<script>
+  let k = 0;
+  document.getElementById('b').onclick = function () {
+    k++;
+    const li = document.createElement('li');
+    li.textContent = 'Банди ' + k;
+    document.getElementById('l').appendChild(li);
+  };
+${X}`],
+['Тоза кардани унсур','remove() унсурро аз саҳифа мебарад. Банди рӯйхатро пахш кунед.',`<ul><li>Яқум</li><li>Дуюм</li><li>Сеюм</li></ul>
+<script>
+  document.querySelectorAll('li').forEach(function (li) {
+    li.onclick = function () { li.remove(); };
+  });
+${X}`],
+['Матн: сатрҳо','Сатр хосиятҳо дорад: length, toUpperCase(), includes(), slice().',`<p id='r'></p>
+<script>
+  const s = 'Group-13';
+  document.getElementById('r').textContent = s.length + ' | ' + s.toUpperCase() + ' | ' + s.includes('13') + ' | ' + s.slice(0, 5);
+${X}`],
+['Рақамҳо','Number матнро ба рақам табдил медиҳад, toFixed() шумораи рақамҳои пас аз нуқтаро муайян мекунад.',`<p id='r'></p>
+<script>
+  const a = Number('3.14159');
+  document.getElementById('r').textContent = a.toFixed(2) + ' | ' + parseInt('42px') + ' | ' + Math.round(2.6);
+${X}`],
+['map ва filter','map ҳар унсури массивро табдил медиҳад, filter танҳо мувофиқҳоро нигоҳ медорад.',`<p id='r'></p>
+<script>
+  const n = [1, 2, 3, 4, 5, 6];
+  const dbl = n.map(function (x) { return x * 2; });
+  const even = n.filter(function (x) { return x % 2 === 0; });
+  document.getElementById('r').textContent = dbl + ' | ' + even;
+${X}`],
+['classList.toggle','toggle синфро илова мекунад, агар набошад, ва мебарад, агар бошад. Бо ҳамин CSS-ро аз JavaScript идора мекунем.',`<style>.on{background:gold}div{padding:20px}</style>
+<div id='d'>Маро пахш кунед</div>
+<script>
+  document.getElementById('d').onclick = function () {
+    this.classList.toggle('on');
+  };
+${X}`],
+['setTimeout','setTimeout функсияро як маротиба пас аз чанд миллисония иҷро мекунад.',`<button id='b'>Пахш кунед</button> <p id='r'></p>
+<script>
+  document.getElementById('b').onclick = function () {
+    document.getElementById('r').textContent = 'Интизор шавед...';
+    setTimeout(function () {
+      document.getElementById('r').textContent = 'Пас аз 2 сония!';
+    }, 2000);
+  };
+${X}`],
+['Сана ва вақт','new Date() вақти ҳозираро медиҳад: getFullYear(), getHours() ва ғайра.',`<p id='r'></p>
+<script>
+  const d = new Date();
+  document.getElementById('r').textContent = 'Сол: ' + d.getFullYear() + ', соат: ' + d.getHours() + ':' + d.getMinutes();
+${X}`],
+['Лоиҳа: бозии ҳадс','Компютер рақами 1–10-ро пинҳон мекунад, шумо ҳадс мезанед. Ҳамаи дарсҳои пештара дар як ҷо!',`<input id='i' type='number' placeholder='1–10'> <button id='b'>Санҷед</button>
+<p id='r'></p>
+<script>
+  const secret = Math.floor(Math.random() * 10) + 1;
+  document.getElementById('b').onclick = function () {
+    const g = Number(document.getElementById('i').value);
+    let m;
+    if (g === secret) m = 'Офарин! Дуруст ҳадс задед';
+    else if (g < secret) m = 'Калонтар';
+    else m = 'Хурдтар';
+    document.getElementById('r').textContent = m;
+  };
+${X}`]
+);
+
+function renderQuiz() {
+  const qs = L[cur].q, box = $('#quiz');
+  let score = 0, done = 0;
+  box.innerHTML = '<h2>' + T[lang].quiz + ': ' + (cur === 'js' ? 'JavaScript' : cur.toUpperCase()) + '</h2><p class="sc"></p>';
+  const sc = box.querySelector('.sc');
+  const upd = () => {
+    let m = '';
+    if (done === qs.length) m = score >= qs.length * 0.8 ? T[lang].v[0] : score >= qs.length * 0.5 ? T[lang].v[1] : T[lang].v[2];
+    sc.textContent = T[lang].ans + ' ' + done + ' / ' + qs.length + ' · ' + T[lang].ok + ' ' + score + m;
+  };
+  qs.forEach((q, i) => {
+    const d = document.createElement('div');
+    d.className = 'q';
+    const h = document.createElement('b');
+    h.textContent = (i + 1) + '. ' + q[0];
+    d.appendChild(h);
+    q[1].forEach((o, j) => {
+      const b = document.createElement('button');
+      b.className = 'opt';
+      b.textContent = o;
+      b.onclick = () => {
+        if (d.dataset.d) return;
+        d.dataset.d = 1; done++;
+        if (j === q[2]) { score++; b.classList.add('ok'); }
+        else { b.classList.add('bad'); d.children[q[2] + 1].classList.add('ok'); }
+        upd();
+      };
+      d.appendChild(b);
+    });
+    box.appendChild(d);
+  });
+  const r = document.createElement('button');
+  r.className = 'try';
+  r.textContent = T[lang].again;
+  r.onclick = renderQuiz;
+  box.appendChild(r);
+  upd();
+}
+
+const T = {
+tg: {ttl:'GROUP-13 — дарсҳои барномасозӣ', nav:['Дарсҳо','Санҷиш','Озмоишгоҳ'], h1:'Барномасозиро содда ва қадам ба қадам ёд гиред', sub:'Се роҳ: HTML, CSS ва JavaScript. Ҳар дарс кӯтоҳ аст, мисоли код дорад ва шумо онро худатон дар озмоишгоҳ месанҷед.', cta:'Оғози дарсҳо', pick:'Роҳро интихоб кунед', t:['Сохтори саҳифа','Намуд ва дизайн','Ҷон ва рафтор'], lab:'Озмоишгоҳ', hint:'Код нависед ё тағйир диҳед. Натиҷа худ аз худ нав мешавад.', foot:'GROUP-13 · Мо якҷоя меомӯзем', les:'Дарси', open:'Дар озмоишгоҳ кушоед', quiz:'Санҷиш', ans:'Ҷавоб дода шуд:', ok:'Дуруст:', again:'Аз нав оғоз кардан', v:[' — Аъло! Шумо тайёр ҳастед.',' — Хуб, дарсҳоро такрор кунед.',' — Дарсҳоро аз нав хонед ва боз кӯшиш кунед.']},
+ru: {ttl:'GROUP-13 — уроки программирования', nav:['Уроки','Проверка','Песочница'], h1:'Учитесь программированию просто и шаг за шагом', sub:'Три направления: HTML, CSS и JavaScript. Каждый урок короткий, с примером кода, который вы сразу пробуете в песочнице.', cta:'Начать уроки', pick:'Выберите направление', t:['Структура страницы','Внешний вид и дизайн','Поведение и логика'], lab:'Песочница', hint:'Пишите или меняйте код. Результат обновляется сам.', foot:'GROUP-13 · Учимся вместе', les:'Урок', open:'Открыть в песочнице', quiz:'Проверка', ans:'Отвечено:', ok:'Верно:', again:'Начать заново', v:[' — Отлично! Вы готовы.',' — Хорошо, повторите уроки.',' — Перечитайте уроки и попробуйте снова.']},
+en: {ttl:'GROUP-13 — programming lessons', nav:['Lessons','Quiz','Playground'], h1:'Learn programming simply, step by step', sub:'Three paths: HTML, CSS and JavaScript. Every lesson is short, has a code example, and you try it yourself in the playground.', cta:'Start lessons', pick:'Choose a path', t:['Page structure','Look and design','Behavior and logic'], lab:'Playground', hint:'Write or change the code. The result updates automatically.', foot:'GROUP-13 · Learning together', les:'Lesson', open:'Open in playground', quiz:'Quiz', ans:'Answered:', ok:'Correct:', again:'Start over', v:[' — Excellent! You are ready.',' — Good, review the lessons.',' — Re-read the lessons and try again.']}
+};
+let lang = (function () {
+  try { const s = localStorage.getItem('g13'); if (T[s]) return s; } catch (e) {}
+  const n = (navigator.language || '').slice(0, 2);
+  return n === 'ru' ? 'ru' : n === 'en' ? 'en' : 'tg';
+})();
+
+function setLang(l) {
+  lang = l;
+  const t = T[l];
+  try { localStorage.setItem('g13', l); } catch (e) {}
+  document.documentElement.lang = l;
+  document.title = t.ttl;
+  const q = (s, v) => { const e = document.querySelector(s); if (e) e.textContent = v; };
+  document.querySelectorAll('nav a').forEach((a, i) => a.textContent = t.nav[i]);
+  q('.hero h1', t.h1); q('.hero p', t.sub); q('.btn', t.cta); q('#lessons', t.pick);
+  document.querySelectorAll('.tab span').forEach((s, i) => s.textContent = t.t[i]);
+  q('#lab', t.lab); q('#lab + p', t.hint); q('footer', t.foot);
+  sb.placeholder = t.search;
+  renderIntro();
+  bars();
+  document.querySelectorAll('.lg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l));
+  render();
+}
+
+const lg = document.createElement('div');
+lg.className = 'lg';
+['tg', 'ru', 'en'].forEach(c => {
+  const b = document.createElement('button');
+  b.dataset.l = c;
+  b.textContent = c === 'tg' ? 'TJ' : c.toUpperCase();
+  b.onclick = () => setLang(c);
+  lg.appendChild(b);
+});
+Object.assign(T.tg, {copy:'Нусха', copied:'Нусха шуд', done:'Хондам', search:'Ҷустуҷӯи дарс...'});
+Object.assign(T.ru, {copy:'Копировать', copied:'Скопировано', done:'Прочитал', search:'Поиск урока...'});
+Object.assign(T.en, {copy:'Copy', copied:'Copied', done:'Done', search:'Search lessons...'});
+
+let prog = {};
+try { prog = JSON.parse(localStorage.getItem('g13p')) || {}; } catch (e) {}
+function saveProg() { try { localStorage.setItem('g13p', JSON.stringify(prog)); } catch (e) {} }
+
+function bars() {
+  document.querySelectorAll('.tab').forEach(tb => {
+    const k = tb.dataset.t, n = L[k].items.length;
+    const d = Object.keys(prog).filter(x => prog[x] && x.indexOf(k) === 0).length;
+    if (!tb.querySelector('.pb')) {
+      const w = document.createElement('div');
+      w.className = 'pb';
+      w.appendChild(document.createElement('u'));
+      const s = document.createElement('small');
+      s.className = 'pc';
+      tb.appendChild(w);
+      tb.appendChild(s);
+    }
+    tb.querySelector('u').style.width = (n ? d * 100 / n : 0) + '%';
+    tb.querySelector('.pc').textContent = d + ' / ' + n + (d === n ? ' ✓' : '');
+  });
+}
+
+T.tg.intro = {h:'Пеш аз дарсҳо: ин забонҳо чистанд?', lead:'Ҳар вебсайт аз се қисм иборат аст. Мисоли хона: HTML — девор ва ҳуҷраҳо, CSS — ранг ва ороиш, JavaScript — барқ ва тугмаҳо. Аввал HTML-ро ёд гиред, баъд CSS ва охирин JavaScript.', l:['Ин чист?','Барои чӣ?','Қоида'], items:[
+['HTML','HTML (HyperText Markup Language) — забони нишонагузорӣ. Он ба браузер мегӯяд, ки дар саҳифа чӣ ҳаст: сарлавҳа, матн, тугма, тасвир ё истинод. Ин забони барномасозӣ нест, балки забони тавсифи мундариҷа аст.','Сохтани сохтор ва мундариҷаи ҳар саҳифаи сайт. Бе HTML саҳифа вуҷуд надорад.','Ҳар унсур бо тег навишта мешавад: тегги кушода, мундариҷа, тегги баста. Баъзе тегҳо (масалан <br>, <img>) тегги баста надоранд.'],
+['CSS','CSS (Cascading Style Sheets) — забони услуб. Он ба унсурҳои HTML ранг, андоза, ҷойгиршавӣ ва ороиш медиҳад.','Дизайни зебо: рангҳо, ҳарфҳо, фосилаҳо, анимация ва мувофиқат ба экрани телефон ва компютер.','Навиштан: селектор { хосият: қимат; }. Селектор мегӯяд, ки ба кадом унсур; хосият — чиро тағйир медиҳем; қимат — чӣ гуна. Ҳар хосият бо нуқтавергул (;) тамом мешавад.'],
+['JavaScript','JavaScript — забони барномасозӣ. Он саҳифаро «зинда» мекунад: ба пахши тугма ҷавоб медиҳад, ҳисоб мекунад ва мундариҷаро иваз мекунад.','Калкуляторҳо, бозиҳо, шаклҳо, санҷиши воридот, тест ва ҳар чизе, ки бояд ҳангоми кор тағйир ёбад.','Барнома аз фармонҳо иборат аст, ки аз боло ба поён иҷро мешаванд. Ҳар фармон одатан бо нуқтавергул тамом мешавад. Қиматҳо дар тағйирёбандаҳо (let) нигоҳ дошта мешаванд.']
+], tip:'Ҳар се забон ба қавсҳо ва аломатҳо ҳассос ҳастанд: як қавси фаромӯшшуда ё нуқтавергул кори саҳифаро вайрон мекунад. Код навиштед, дар озмоишгоҳ дарҳол санҷед.'};
+T.ru.intro = {h:'Перед уроками: что это за языки?', lead:'Любой сайт состоит из трёх частей. Пример с домом: HTML — стены и комнаты, CSS — цвет и отделка, JavaScript — электричество и выключатели. Сначала изучите HTML, затем CSS и в конце JavaScript.', l:['Что это?','Для чего?','Правило'], items:[
+['HTML','HTML (HyperText Markup Language) — язык разметки. Он сообщает браузеру, что есть на странице: заголовок, текст, кнопка, изображение или ссылка. Это не язык программирования, а язык описания содержимого.','Создание структуры и содержимого каждой страницы сайта. Без HTML страницы не существует.','Каждый элемент записывается тегом: открывающий тег, содержимое, закрывающий тег. Некоторые теги (например <br>, <img>) закрывающего не имеют.'],
+['CSS','CSS (Cascading Style Sheets) — язык стилей. Он задаёт элементам HTML цвет, размер, расположение и оформление.','Красивый дизайн: цвета, шрифты, отступы, анимации и адаптация под экран телефона и компьютера.','Запись: селектор { свойство: значение; }. Селектор указывает, к какому элементу, свойство — что меняем, значение — как именно. Каждое свойство заканчивается точкой с запятой (;).'],
+['JavaScript','JavaScript — язык программирования. Он «оживляет» страницу: реагирует на нажатие кнопки, считает и меняет содержимое.','Калькуляторы, игры, формы, проверка ввода, тесты и всё, что должно меняться во время работы.','Программа состоит из команд, которые выполняются сверху вниз. Каждая команда обычно заканчивается точкой с запятой. Значения хранятся в переменных (let).']
+], tip:'Во всех трёх языках важны скобки и знаки: одна забытая скобка или точка с запятой ломает страницу. Написали код — сразу проверьте в песочнице.'};
+T.en.intro = {h:'Before the lessons: what are these languages?', lead:'Every website has three parts. Think of a house: HTML is the walls and rooms, CSS is the paint and decoration, JavaScript is the electricity and switches. Learn HTML first, then CSS, and JavaScript last.', l:['What is it?','What is it for?','The rule'], items:[
+['HTML','HTML (HyperText Markup Language) is a markup language. It tells the browser what is on the page: a heading, text, a button, an image or a link. It is not a programming language; it describes content.','Building the structure and content of every web page. Without HTML there is no page.','Each element is written with tags: an opening tag, the content, and a closing tag. Some tags (such as <br> and <img>) have no closing tag.'],
+['CSS','CSS (Cascading Style Sheets) is a style language. It gives HTML elements color, size, position and decoration.','Good-looking design: colors, fonts, spacing, animation, and layouts that fit phone and computer screens.','Written as: selector { property: value; }. The selector says which element, the property says what to change, the value says how. Each property ends with a semicolon (;).'],
+['JavaScript','JavaScript is a programming language. It brings the page to life: it reacts to button clicks, calculates, and changes content.','Calculators, games, forms, input checks, quizzes, and anything that must change while the page is in use.','A program is a list of commands run from top to bottom. Each command usually ends with a semicolon. Values are stored in variables (let).']
+], tip:'All three languages are strict about brackets and symbols: one forgotten bracket or semicolon can break the page. After writing code, test it right away in the playground.'};
+
+const IC = ['<p>Hello!</p>', 'p { color: red; }', 'let n = 5;'];
+const intro = document.createElement('section');
+intro.id = 'intro';
+document.getElementById('lessons').before(intro);
+document.querySelector('.btn').href = '#intro';
+
+function renderIntro() {
+  const d = T[lang].intro;
+  intro.innerHTML = '';
+  const h = document.createElement('h2');
+  h.textContent = d.h;
+  const p = document.createElement('p');
+  p.className = 'lead';
+  p.textContent = d.lead;
+  const g = document.createElement('div');
+  g.className = 'ig';
+  d.items.forEach((it, i) => {
+    const c = document.createElement('article');
+    c.className = 'ic';
+    c.style.setProperty('--c', ['var(--html)', 'var(--css)', 'var(--js)'][i]);
+    const t = document.createElement('h3');
+    t.textContent = it[0];
+    c.appendChild(t);
+    for (let k = 0; k < 3; k++) {
+      const b = document.createElement('p');
+      const s = document.createElement('b');
+      s.textContent = d.l[k] + ' ';
+      b.appendChild(s);
+      b.appendChild(document.createTextNode(it[k + 1]));
+      c.appendChild(b);
+    }
+    const pre = document.createElement('pre');
+    pre.textContent = IC[i];
+    c.appendChild(pre);
+    g.appendChild(c);
+  });
+  const tp = document.createElement('p');
+  tp.className = 'tip';
+  tp.textContent = d.tip;
+  intro.append(h, p, g, tp);
+}
+
+const sb = document.createElement('input');
+sb.type = 'search';
+sb.className = 'sb';
+sb.oninput = () => document.querySelectorAll('.lesson').forEach(a => {
+  a.hidden = !!sb.value && !a.textContent.toLowerCase().includes(sb.value.toLowerCase());
+});
+document.getElementById('list').before(sb);
+
+const th = document.createElement('button');
+th.className = 'tgl';
+th.setAttribute('aria-label', 'Theme');
+function setTheme(m) {
+  document.documentElement.dataset.theme = m;
+  th.textContent = m === 'dark' ? '☀' : '☾';
+  try { localStorage.setItem('g13t', m); } catch (e) {}
+}
+let m0;
+try { m0 = localStorage.getItem('g13t'); } catch (e) {}
+if (m0 !== 'dark' && m0 !== 'light') m0 = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+th.onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+setTheme(m0);
+lg.appendChild(th);
+document.querySelector('header').appendChild(lg);
+
+const $ = s => document.querySelector(s);
+const ed = $('#ed'), fr = $('#fr');
+let cur = 'html', timer;
+
+function run() { fr.srcdoc = '<meta charset="utf-8"><body style="font-family:Arial,sans-serif">' + ed.value; }
+
+function render() {
+  const t = L[cur], box = $('#list');
+  box.innerHTML = '';
+  t.items.forEach((it, i) => {
+    const a = document.createElement('article');
+    a.className = 'lesson';
+    a.style.setProperty('--c', t.c);
+    a.innerHTML = '<h3></h3><p></p><pre></pre><button class="try">' + T[lang].open + '</button>';
+    a.children[0].textContent = T[lang].les + ' ' + (i + 1) + '. ' + it[0];
+    a.children[1].textContent = it[1];
+    a.children[2].textContent = it[2];
+    a.children[3].onclick = () => { ed.value = it[2]; run(); $('#lab').scrollIntoView({behavior: 'smooth'}); };
+    const key = cur + i;
+    const cp = document.createElement('button');
+    cp.className = 'try';
+    cp.textContent = T[lang].copy;
+    cp.onclick = () => {
+      try {
+        navigator.clipboard.writeText(it[2]).then(() => {
+          cp.textContent = T[lang].copied;
+          setTimeout(() => cp.textContent = T[lang].copy, 1500);
+        }).catch(() => {});
+      } catch (e) {}
+    };
+    const dn = document.createElement('button');
+    dn.className = 'try';
+    const mark = () => {
+      const on = !!prog[key];
+      dn.textContent = (on ? '✓ ' : '') + T[lang].done;
+      dn.setAttribute('aria-pressed', on);
+      a.classList.toggle('fin', on);
+    };
+    dn.onclick = () => { prog[key] = !prog[key]; saveProg(); mark(); bars(); };
+    mark();
+    a.appendChild(cp);
+    a.appendChild(dn);
+    a.hidden = !!sb.value && !a.textContent.toLowerCase().includes(sb.value.toLowerCase());
+    box.appendChild(a);
+  });
+  document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', b.dataset.t === cur));
+  renderQuiz();
+}
+
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => { cur = b.dataset.t; render(); });
+ed.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 400); });
+
+ed.value = L.html.items[0][2];
+setLang(lang);
+render();
+run();
+</script>
+</body>
+</html>
